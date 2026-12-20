@@ -1,0 +1,2 @@
+-- Vampire duel
+print("hola")
