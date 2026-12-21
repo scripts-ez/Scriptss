@@ -1,2 +1,2 @@
--- Para robar todo
+-- auto code
 print("hola")
