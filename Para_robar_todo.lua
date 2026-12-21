@@ -1,2 +1,0 @@
--- auto code
-print("hola")
