@@ -1,0 +1,2 @@
+-- Auto steal
+print("hola")
