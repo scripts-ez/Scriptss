@@ -1,0 +1,2 @@
+-- Freze trade
+print("hola")
