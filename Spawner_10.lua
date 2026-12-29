@@ -1,2 +1,0 @@
--- Spawner
-print("hola")
