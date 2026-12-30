@@ -1,0 +1,2 @@
+-- Auto-leave
+print("hola")
