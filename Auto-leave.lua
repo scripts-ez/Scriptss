@@ -1,2 +1,0 @@
--- Auto-leave
-print("hola")
