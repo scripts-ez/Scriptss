@@ -1,2 +1,0 @@
--- Nxgative
-print("hola")
